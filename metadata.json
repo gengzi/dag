@@ -1,0 +1,5 @@
+{
+  "name": "FlowTest API Designer",
+  "description": "A low-code DAG editor for designing and simulating API test workflows with cycle detection and advanced execution policies.",
+  "requestFramePermissions": []
+}
